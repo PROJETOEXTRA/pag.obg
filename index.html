@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 Formas de Ganhar Dinheiro — Descubra qual combina com você</title>
+<meta name="description" content="Um guia com 50 oportunidades de renda extra explicadas passo a passo, para você encontrar a que combina com sua realidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#2563EB;
+    --blue-dark:#172554;
+    --bg:#F8FAFC;
+    --text:#111827;
+    --green:#16A34A;
+    --white:#FFFFFF;
+    --blue-10: rgba(37,99,235,.08);
+    --blue-20: rgba(37,99,235,.14);
+    --radius: 16px;
+    --shadow: 0 8px 30px rgba(23,37,84,.08);
+    --shadow-lg: 0 20px 50px rgba(23,37,84,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Sora',sans-serif;
+    color:var(--blue-dark);
+    line-height:1.12;
+    margin:0;
+  }
+  p{line-height:1.6;}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
+  .section{padding:64px 0;}
+  .eyebrow{
+    display:inline-block;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--blue);
+    background:var(--blue-10);
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:16px;
+  }
+  .center{text-align:center;}
+  .muted{color:#4B5563;}
+  .small{font-size:13.5px;}
+
+  /* ===== Offer bar / countdown ===== */
+  .offer-bar{
+    position:sticky; top:0; z-index:50;
+    background:linear-gradient(90deg,var(--blue-dark),var(--blue));
+    color:var(--white);
+    padding:10px 16px;
+    text-align:center;
+  }
+  .offer-bar .inner{
+    max-width:1080px;margin:0 auto;
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+    gap:10px 18px;
+  }
+  .offer-bar strong{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;}
+  .clock{
+    display:flex;gap:6px;font-family:'Sora',sans-serif;font-weight:700;
+  }
+  .clock span{
+    background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:8px;
+    padding:3px 8px;
+    min-width:34px;
+    text-align:center;
+    font-size:14px;
+  }
+  .clock .sep{background:none;border:none;padding:3px 0;}
+
+  /* ===== Nav ===== */
+  .nav{
+    padding:16px 0;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{
+    font-family:'Sora',sans-serif;font-weight:800;font-size:16px;color:var(--blue-dark);
+    display:flex;align-items:center;gap:8px;
+  }
+  .logo .dot{width:9px;height:9px;border-radius:50%;background:var(--green);display:inline-block;}
+  .nav-price{
+    font-size:13px;font-weight:600;color:var(--blue-dark);
+    background:var(--white);border:1px solid #E2E8F0;
+    padding:7px 14px;border-radius:999px;
+  }
+
+  /* ===== Buttons ===== */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    font-family:'Sora',sans-serif;font-weight:700;font-size:16px;
+    padding:17px 30px;border-radius:12px;
+    cursor:pointer;border:none;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    text-align:center;
+  }
+  .btn-primary{
+    background:var(--blue);color:var(--white);
+    box-shadow:0 10px 24px rgba(37,99,235,.35);
+  }
+  .btn-primary:hover{background:#1d4fd1;transform:translateY(-2px);box-shadow:0 14px 30px rgba(37,99,235,.42);}
+  .btn-full{width:100%;}
+  .btn-ghost{
+    background:var(--white);color:var(--blue-dark);
+    border:1.5px solid #E2E8F0;
+  }
+  .btn-ghost:hover{border-color:var(--blue);color:var(--blue);}
+  .btn-wpp{
+    background:var(--green);color:var(--white);
+    box-shadow:0 10px 24px rgba(22,163,74,.3);
+  }
+  .btn-wpp:hover{background:#128a3e;transform:translateY(-2px);}
+  .btn-row{display:flex;justify-content:center;}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;
+    padding:56px 0 60px;
+    background:
+      radial-gradient(60% 60% at 85% 10%, var(--blue-10), transparent 60%),
+      var(--bg);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1fr;gap:36px;align-items:center;
+  }
+  .kicker{
+    font-size:13.5px;font-weight:700;letter-spacing:.06em;
+    color:var(--blue-dark);text-transform:uppercase;
+    margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(32px,7vw,54px);
+    font-weight:800;letter-spacing:-.02em;
+  }
+  .hero .sub{
+    margin-top:18px;font-size:17px;color:#374151;max-width:560px;
+  }
+  .price-highlight{
+    margin-top:26px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+  }
+  .price-old{font-size:18px;color:#9CA3AF;text-decoration:line-through;font-weight:600;}
+  .price-new{font-family:'Sora',sans-serif;font-size:34px;font-weight:800;color:var(--green);}
+  .price-tag{
+    font-size:12.5px;font-weight:700;background:var(--green);color:var(--white);
+    padding:4px 10px;border-radius:6px;letter-spacing:.02em;
+  }
+  .hero-cta{margin-top:30px;}
+  .hero-feats{
+    margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 22px;
+    font-size:13.5px;color:#4B5563;font-weight:500;
+  }
+  .hero-note{
+    margin-top:26px;font-size:12.5px;color:#6B7280;
+    border-left:3px solid #E2E8F0;padding-left:12px;max-width:520px;
+  }
+
+  /* signature visual: constellation of 50 paths */
+  .paths-visual{
+    position:relative;width:100%;aspect-ratio:1/1;max-width:420px;margin:0 auto;
+  }
+  .paths-visual svg{width:100%;height:100%;}
+  .paths-visual .core{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    background:var(--white);border-radius:20px;box-shadow:var(--shadow-lg);
+    padding:22px 26px;text-align:center;border:1px solid #E2E8F0;
+    z-index:2;
+  }
+  .paths-visual .core .num{font-family:'Sora',sans-serif;font-weight:800;font-size:30px;color:var(--blue);}
+  .paths-visual .core .lbl{font-size:11px;font-weight:600;color:#6B7280;text-transform:uppercase;letter-spacing:.06em;margin-top:2px;}
+
+  /* ===== Cards generic ===== */
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;}
+  .card{
+    background:var(--white);border:1px solid #E9EDF3;border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow);
+  }
+  .card h3{font-size:16.5px;font-weight:700;margin-bottom:6px;}
+  .card p{font-size:14.5px;color:#4B5563;margin:0;}
+  .card .ic{font-size:22px;margin-bottom:10px;display:block;}
+
+  /* pain cards */
+  .pain-card{
+    background:var(--white);border:1px solid #E9EDF3;border-radius:14px;
+    padding:18px 20px;box-shadow:var(--shadow);
+    font-weight:600;font-size:14.5px;color:var(--blue-dark);
+    display:flex;gap:10px;align-items:flex-start;
+  }
+  .pain-card .x{color:#EF4444;font-weight:800;}
+
+  /* ebook mock */
+  .ebook-mock{
+    position:relative;max-width:280px;margin:0 auto;
+  }
+  .ebook-cover{
+    background:linear-gradient(160deg,var(--blue-dark),var(--blue));
+    border-radius:14px;aspect-ratio:3/4;
+    box-shadow:0 24px 50px rgba(23,37,84,.28);
+    display:flex;flex-direction:column;justify-content:space-between;
+    padding:28px 22px;color:var(--white);
+    transform:rotate(-2deg);
+  }
+  .ebook-cover .top{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:700;}
+  .ebook-cover .mid{font-family:'Sora',sans-serif;font-weight:800;font-size:26px;line-height:1.15;}
+  .ebook-cover .bottom{font-size:12px;opacity:.8;}
+
+  /* categories */
+  .cat-pill-grid{display:grid;grid-template-columns:1fr;gap:12px;}
+  .cat-card{
+    background:var(--white);border:1px solid #E9EDF3;border-radius:14px;padding:18px 20px;
+    box-shadow:var(--shadow);
+  }
+  .cat-card .cat-name{font-family:'Sora',sans-serif;font-weight:700;font-size:15px;color:var(--blue-dark);margin-bottom:8px;}
+  .cat-card .examples{font-size:13.5px;color:#6B7280;}
+  .cat-card .tagnum{
+    display:inline-block;font-size:11px;font-weight:700;color:var(--blue);
+    background:var(--blue-10);padding:2px 8px;border-radius:999px;margin-bottom:10px;
+  }
+
+  /* story */
+  .story{
+    background:var(--white);border-radius:20px;border:1px solid #E9EDF3;
+    padding:32px 24px;box-shadow:var(--shadow);position:relative;
+  }
+  .story-tag{
+    display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;
+    text-transform:uppercase;background:#FEF3C7;color:#92400E;
+    padding:5px 12px;border-radius:999px;margin-bottom:16px;
+  }
+  .story p{color:#374151;font-size:15.5px;margin:0 0 14px;}
+  .story .quote{
+    font-family:'Sora',sans-serif;font-weight:600;font-size:17px;color:var(--blue-dark);
+    border-left:3px solid var(--blue);padding-left:14px;margin:18px 0;
+  }
+
+  /* pricing block */
+  .price-box{
+    background:linear-gradient(160deg,var(--blue-dark),#0f1a3d);
+    border-radius:24px;padding:36px 24px;color:var(--white);
+    text-align:center;box-shadow:var(--shadow-lg);
+  }
+  .price-box .old{font-size:16px;color:#94A3B8;text-decoration:line-through;}
+  .price-box .new{font-family:'Sora',sans-serif;font-weight:800;font-size:46px;color:#4ADE80;margin:6px 0 4px;}
+  .price-box .per{font-size:13px;color:#CBD5E1;margin-bottom:22px;}
+  .includes{
+    text-align:left;max-width:380px;margin:0 auto 26px;
+    display:grid;gap:10px;
+  }
+  .includes .item{display:flex;gap:10px;align-items:center;font-size:14.5px;}
+  .includes .item .chk{color:#4ADE80;font-weight:800;}
+
+  /* bonus */
+  .bonus-card{
+    background:var(--white);border:1px dashed #CBD5E1;border-radius:14px;
+    padding:18px 20px;box-shadow:var(--shadow);
+    display:flex;gap:12px;align-items:flex-start;
+  }
+  .bonus-card .tag{
+    font-size:10.5px;font-weight:800;color:var(--green);letter-spacing:.06em;text-transform:uppercase;
+  }
+
+  /* social proof */
+  .stat-card{
+    background:var(--white);border:1px solid #E9EDF3;border-radius:16px;
+    padding:26px 20px;text-align:center;box-shadow:var(--shadow);
+  }
+  .stat-card .num{
+    font-family:'Sora',sans-serif;font-weight:800;font-size:28px;color:var(--blue);
+  }
+  .stat-card .lbl{font-size:13px;color:#6B7280;margin-top:4px;}
+  .editable-note{
+    font-size:12px;color:#9CA3AF;border:1px dashed #D1D5DB;border-radius:8px;
+    padding:8px 10px;margin-top:8px;
+  }
+  .testimonial-slot{
+    background:var(--white);border:1px dashed #CBD5E1;border-radius:14px;
+    padding:20px;color:#9CA3AF;font-size:13.5px;text-align:center;
+  }
+
+  /* faq */
+  .faq-item{
+    background:var(--white);border:1px solid #E9EDF3;border-radius:14px;
+    margin-bottom:12px;box-shadow:var(--shadow);overflow:hidden;
+  }
+  .faq-q{
+    padding:18px 20px;display:flex;justify-content:space-between;align-items:center;
+    cursor:pointer;font-weight:700;font-family:'Sora',sans-serif;font-size:15px;color:var(--blue-dark);
+  }
+  .faq-q .arrow{transition:transform .2s ease;color:var(--blue);font-size:18px;}
+  .faq-item.open .arrow{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .25s ease;
+    padding:0 20px;
+  }
+  .faq-item.open .faq-a{max-height:220px;padding:0 20px 18px;}
+  .faq-a p{font-size:14.5px;color:#4B5563;margin:0;}
+
+  /* versus */
+  .versus-grid{display:grid;grid-template-columns:1fr;gap:20px;}
+  .versus-col{
+    border-radius:18px;padding:24px 22px;
+  }
+  .versus-col.bad{background:#FEF2F2;border:1px solid #FECACA;}
+  .versus-col.good{background:#F0FDF4;border:1px solid #BBF7D0;}
+  .versus-col h3{font-size:15px;margin-bottom:14px;font-family:'Sora',sans-serif;}
+  .versus-col.bad h3{color:#B91C1C;}
+  .versus-col.good h3{color:#15803D;}
+  .versus-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+  .versus-col li{font-size:14.5px;display:flex;gap:8px;align-items:flex-start;}
+
+  /* whatsapp */
+  .wpp-box{
+    background:var(--white);border:1px solid #E9EDF3;border-radius:20px;
+    padding:30px 24px;text-align:center;box-shadow:var(--shadow);
+  }
+
+  /* final cta */
+  .final-cta{
+    background:linear-gradient(160deg,var(--blue),var(--blue-dark));
+    border-radius:28px;padding:48px 26px;color:var(--white);text-align:center;
+    position:relative;overflow:hidden;
+  }
+  .final-cta h2{color:var(--white);font-size:clamp(26px,6vw,38px);}
+  .final-cta .sub{color:#DBEAFE;font-weight:600;font-size:17px;margin-top:10px;}
+  .final-cta p.body{color:#E2E8F0;max-width:520px;margin:18px auto 0;font-size:15px;}
+  .final-cta .price-highlight{justify-content:center;margin-top:26px;}
+  .final-cta .price-old{color:#9CB3E8;}
+  .final-cta .price-new{color:#4ADE80;}
+  .final-cta .btn-primary{background:var(--white);color:var(--blue-dark);box-shadow:0 14px 30px rgba(0,0,0,.2);}
+  .final-cta .btn-primary:hover{background:#F1F5F9;}
+  .final-cta .mini{margin-top:18px;font-size:12.5px;color:#BFDBFE;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+  /* footer */
+  footer{background:var(--blue-dark);color:#CBD5E1;padding:44px 0 24px;}
+  footer .fgrid{display:grid;grid-template-columns:1fr;gap:26px;}
+  footer h4{color:var(--white);font-family:'Sora',sans-serif;font-size:15px;margin-bottom:10px;}
+  footer a{color:#94A3B8;font-size:13.5px;}
+  footer a:hover{color:var(--white);}
+  footer .links{display:grid;gap:8px;}
+  footer .disclaimer{
+    margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);
+    font-size:12px;color:#7C8AAE;line-height:1.6;
+  }
+  footer .bottom{margin-top:18px;font-size:12px;color:#64709A;text-align:center;}
+
+  /* section title helper */
+  .stitle{font-size:clamp(24px,5vw,34px);font-weight:800;letter-spacing:-.01em;max-width:640px;}
+  .stitle.center{margin:0 auto;}
+  .slead{color:#4B5563;font-size:15.5px;max-width:600px;margin-top:14px;}
+
+  @media(min-width:760px){
+    .hero-grid{grid-template-columns:1.1fr .9fr;}
+    .grid.cols-2{grid-template-columns:1fr 1fr;}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr);}
+    .grid.cols-4{grid-template-columns:repeat(4,1fr);}
+    .cat-pill-grid{grid-template-columns:repeat(3,1fr);}
+    .versus-grid{grid-template-columns:1fr 1fr;}
+    .section{padding:88px 0;}
+    .includes{max-width:420px;}
+  }
+
+  ::selection{background:var(--blue-20);}
+  :focus-visible{outline:2.5px solid var(--blue);outline-offset:2px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- OFFER BAR / COUNTDOWN -->
+<div class="offer-bar">
+  <div class="inner">
+    <strong>⚡ Oferta especial disponível agora</strong>
+    <div class="clock" id="clock">
+      <span id="hh">00</span><span class="sep">h</span>
+      <span id="mm">00</span><span class="sep">m</span>
+      <span id="ss">00</span><span class="sep">s</span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap nav">
+  <div class="logo"><span class="dot"></span> 50 Formas de Ganhar Dinheiro</div>
+  <a href="https://pay.kiwify.com.br/eCYjCUn" class="nav-price">De R$19,90 por R$7,90</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">Você não precisa de mais um mês igual ao último.</div>
+      <h1>50 Formas de<br>Ganhar Dinheiro</h1>
+      <p class="sub">Descubra diferentes maneiras de criar uma renda extra e encontre uma oportunidade que combine com suas habilidades, seu tempo e a sua realidade.</p>
+
+      <div class="price-highlight">
+        <span class="price-old">R$19,90</span>
+        <span class="price-new">R$7,90</span>
+        <span class="price-tag">HOJE</span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="https://pay.kiwify.com.br/eCYjCUn" class="btn btn-primary">QUERO CONHECER AS 50 FORMAS →</a>
+      </div>
+
+      <div class="hero-feats">
+        <span>🔒 Acesso digital</span>
+        <span>📱 Leia pelo celular, tablet ou computador</span>
+        <span>⚡ Receba o material após a compra</span>
+      </div>
+
+      <p class="hero-note">Resultados variam de acordo com dedicação, experiência, mercado e execução. O material não garante ganhos financeiros.</p>
+    </div>
+
+    <div class="paths-visual" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <g stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.4">
+          <line x1="200" y1="200" x2="60" y2="90"/>
+          <line x1="200" y1="200" x2="340" y2="80"/>
+          <line x1="200" y1="200" x2="50" y2="230"/>
+          <line x1="200" y1="200" x2="350" y2="240"/>
+          <line x1="200" y1="200" x2="120" y2="340"/>
+          <line x1="200" y1="200" x2="290" y2="345"/>
+          <line x1="200" y1="200" x2="200" y2="40"/>
+        </g>
+        <g fill="#2563EB">
+          <circle cx="60" cy="90" r="5" opacity=".55"/>
+          <circle cx="340" cy="80" r="6" opacity=".7"/>
+          <circle cx="50" cy="230" r="4" opacity=".45"/>
+          <circle cx="350" cy="240" r="5.5" opacity=".6"/>
+          <circle cx="120" cy="340" r="5" opacity=".5"/>
+          <circle cx="290" cy="345" r="6" opacity=".65"/>
+          <circle cx="200" cy="40" r="4.5" opacity=".5"/>
+        </g>
+      </svg>
+      <div class="core">
+        <div class="num">50</div>
+        <div class="lbl">oportunidades</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="stitle center">Talvez o problema não seja falta de vontade.</h2>
+    <p class="slead center" style="margin-left:auto;margin-right:auto;">Você quer aumentar sua renda, mas quando procura uma forma de começar encontra centenas de ideias diferentes, informações espalhadas e pessoas prometendo resultados rápidos.</p>
+
+    <div class="grid cols-2" style="margin-top:36px;">
+      <div class="pain-card"><span class="x">✕</span> Não sei por onde começar.</div>
+      <div class="pain-card"><span class="x">✕</span> Tenho várias ideias, mas nunca começo.</div>
+      <div class="pain-card"><span class="x">✕</span> Não sei qual oportunidade combina comigo.</div>
+      <div class="pain-card"><span class="x">✕</span> Tenho pouco dinheiro para investir.</div>
+      <div class="pain-card" style="grid-column:1/-1;"><span class="x">✕</span> Quero uma renda extra, mas preciso de algo possível para minha realidade.</div>
+    </div>
+
+    <p class="center" style="margin-top:34px;font-weight:600;color:var(--blue-dark);font-size:16px;">Foi justamente para organizar essas possibilidades que criamos este guia.</p>
+  </div>
+</section>
+
+<!-- APRESENTAÇÃO -->
+<section class="section" style="background:var(--white);">
+  <div class="wrap hero-grid" style="align-items:center;">
+    <div class="ebook-mock">
+      <div class="ebook-cover">
+        <div class="top">Guia digital</div>
+        <div class="mid">50 Formas de Ganhar Dinheiro</div>
+        <div class="bottom">50 oportunidades · explicações práticas · plano de ação</div>
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow">O produto</div>
+      <h2 class="stitle">Conheça o 50 Formas de Ganhar Dinheiro</h2>
+      <p class="slead">Um guia que reúne 50 oportunidades diferentes de renda extra e explica, de forma simples, como cada uma funciona — para você comparar e escolher a que faz mais sentido para o seu momento.</p>
+      <div class="grid" style="margin-top:22px;">
+        <div class="pain-card" style="font-weight:500;"><span style="color:var(--green);font-weight:800;">✓</span> 50 oportunidades diferentes</div>
+        <div class="pain-card" style="font-weight:500;"><span style="color:var(--green);font-weight:800;">✓</span> Como cada uma funciona</div>
+        <div class="pain-card" style="font-weight:500;"><span style="color:var(--green);font-weight:800;">✓</span> O que é necessário para começar</div>
+        <div class="pain-card" style="font-weight:500;"><span style="color:var(--green);font-weight:800;">✓</span> Como encontrar clientes ou oportunidades</div>
+        <div class="pain-card" style="font-weight:500;"><span style="color:var(--green);font-weight:800;">✓</span> Como estruturar uma oferta</div>
+        <div class="pain-card" style="font-weight:500;"><span style="color:var(--green);font-weight:800;">✓</span> Erros comuns e primeiro passo recomendado</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE EXISTE DENTRO -->
+<section class="section">
+  <div class="wrap">
+    <div class="eyebrow">Como o conteúdo é organizado</div>
+    <h2 class="stitle">Você não recebe apenas uma lista de ideias.</h2>
+    <p class="slead">Cada oportunidade foi organizada para que você entenda o caminho entre descobrir uma ideia e saber qual poderia ser o seu primeiro passo.</p>
+
+    <div class="grid cols-3" style="margin-top:34px;">
+      <div class="card"><span class="ic">💡</span><h3>O que é</h3><p>Entenda rapidamente do que se trata cada oportunidade.</p></div>
+      <div class="card"><span class="ic">🛠️</span><h3>O que você precisa</h3><p>Os requisitos mínimos para começar a testar.</p></div>
+      <div class="card"><span class="ic">🚀</span><h3>Como começar</h3><p>Um caminho prático para sair da ideia para a ação.</p></div>
+      <div class="card"><span class="ic">🎯</span><h3>Onde encontrar oportunidades</h3><p>Lugares e canais para buscar as primeiras chances.</p></div>
+      <div class="card"><span class="ic">💬</span><h3>Como encontrar clientes</h3><p>Formas simples de se apresentar e ser encontrado.</p></div>
+      <div class="card"><span class="ic">⚠️</span><h3>Erros para evitar</h3><p>O que costuma travar quem está começando.</p></div>
+    </div>
+    <div class="grid" style="margin-top:16px;">
+      <div class="card"><span class="ic">📋</span><h3>Primeiro passo</h3><p>Uma ação clara e objetiva para sair do zero.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section class="section" style="background:var(--white);">
+  <div class="wrap">
+    <div class="eyebrow center" style="display:block;text-align:center;width:fit-content;margin:0 auto 16px;">As categorias</div>
+    <h2 class="stitle center">50 possibilidades. Diferentes caminhos.</h2>
+    <p class="slead center" style="margin-left:auto;margin-right:auto;">Organizadas por área, para você navegar até encontrar a que combina com você.</p>
+
+    <div class="cat-pill-grid" style="margin-top:34px;">
+      <div class="cat-card"><span class="tagnum">01</span><div class="cat-name">Serviços digitais</div><div class="examples">Criação de sites, edição de vídeos, design, gestão de redes sociais.</div></div>
+      <div class="cat-card"><span class="tagnum">02</span><div class="cat-name">Freelancing</div><div class="examples">Trabalhos avulsos com base nas suas habilidades atuais.</div></div>
+      <div class="cat-card"><span class="tagnum">03</span><div class="cat-name">Vendas</div><div class="examples">Venda de doces, produtos e itens do dia a dia.</div></div>
+      <div class="cat-card"><span class="tagnum">04</span><div class="cat-name">Produtos digitais</div><div class="examples">Criação e venda de materiais e infoprodutos próprios.</div></div>
+      <div class="cat-card"><span class="tagnum">05</span><div class="cat-name">Criação de conteúdo</div><div class="examples">Marketing de afiliados e produção de conteúdo online.</div></div>
+      <div class="cat-card"><span class="tagnum">06</span><div class="cat-name">Serviços locais</div><div class="examples">Oportunidades próximas de casa, na sua região.</div></div>
+    </div>
+    <div class="grid" style="margin-top:12px;">
+      <div class="cat-card center"><div class="examples">E muito mais — ao todo, 50 oportunidades detalhadas dentro do guia.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTÓRIA ILUSTRATIVA -->
+<section class="section">
+  <div class="wrap" style="max-width:760px;">
+    <div class="story">
+      <span class="story-tag" style="background:var(--blue-10);color:var(--blue);">🖊️ A história por trás do guia</span>
+      <p>Eu trabalhava e estudava, tinha pouco tempo livre e queria aumentar minha renda. Pesquisei várias ideias na internet, mas cada lugar apresentava uma oportunidade diferente — e eu acabava travado, sem saber por qual caminho seguir.</p>
+      <p class="quote">"Depois de organizar as opções, escolhi uma atividade compatível com o tempo e as habilidades que já tinha."</p>
+      <p>Estruturei uma oferta simples e comecei a procurar potenciais clientes. Meu objetivo nunca foi encontrar uma fórmula mágica — foi encontrar uma oportunidade adequada à minha realidade e dar o primeiro passo. Foi essa experiência que me motivou a organizar este guia.</p>
+      <p class="small muted" style="margin-top:16px;">*Relato baseado na experiência pessoal do criador do guia. Resultados individuais variam e não são garantidos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- E SE VOCÊ ESTIVER NA MESMA SITUAÇÃO -->
+<section class="section" style="background:linear-gradient(160deg,var(--blue-dark),#0f1a3d);color:var(--white);">
+  <div class="wrap center" style="max-width:620px;">
+    <h2 class="stitle center" style="color:var(--white);">Talvez você tenha se reconhecido nessa história.</h2>
+    <p style="color:#CBD5E1;margin-top:16px;font-size:15.5px;">Talvez você também esteja cansado de procurar e continuar no mesmo lugar. Você não precisa descobrir tudo hoje — precisa apenas encontrar uma possibilidade que faça sentido para você e dar o primeiro passo.</p>
+    <div style="margin-top:30px;" class="btn-row">
+      <a href="https://pay.kiwify.com.br/eCYjCUn" class="btn btn-primary">QUERO COMEÇAR A EXPLORAR AS POSSIBILIDADES</a>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ RECEBE -->
+<section class="section" style="background:var(--white);">
+  <div class="wrap" style="max-width:760px;">
+    <h2 class="stitle center">Tudo isso por menos do que uma refeição.</h2>
+
+    <div class="grid cols-2" style="margin-top:32px;">
+      <div class="card"><span class="ic">📕</span><h3>E-book principal</h3><p>50 Formas de Ganhar Dinheiro, completo e organizado.</p></div>
+      <div class="card"><span class="ic">📚</span><h3>50 oportunidades explicadas</h3><p>Passo a passo de cada uma das oportunidades.</p></div>
+      <div class="card"><span class="ic">🚀</span><h3>Plano de ação</h3><p>Um caminho claro para sair da teoria e agir.</p></div>
+      <div class="card"><span class="ic">📋</span><h3>Checklists</h3><p>Para organizar sua escolha e seus próximos passos.</p></div>
+      <div class="card"><span class="ic">🎁</span><h3>Bônus inclusos</h3><p>Materiais extras para apoiar o seu início.</p></div>
+      <div class="card"><span class="ic">💻</span><h3>Acesso digital</h3><p>Leia quando e onde quiser, no dispositivo que preferir.</p></div>
+    </div>
+
+    <div class="price-box" style="margin-top:40px;">
+      <div class="old">R$19,90</div>
+      <div class="new">R$7,90</div>
+      <div class="per">pagamento único · acesso digital</div>
+      <a href="https://pay.kiwify.com.br/eCYjCUn" class="btn btn-primary btn-full" style="max-width:360px;margin:0 auto;">QUERO MEU GUIA POR R$7,90</a>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="stitle center">E ainda tem mais.</h2>
+    <p class="slead center" style="margin-left:auto;margin-right:auto;">Bônus complementares para apoiar sua jornada.</p>
+
+    <div class="grid cols-2" style="margin-top:32px;">
+      <div class="bonus-card">🎁<div><div class="tag">Bônus 1</div><h3 style="font-size:15px;margin:4px 0;">Plano de ação de 7 dias</h3><p style="font-size:13.5px;color:#4B5563;margin:0;">Um roteiro simples para os primeiros passos.</p></div></div>
+      <div class="bonus-card">🎁<div><div class="tag">Bônus 2</div><h3 style="font-size:15px;margin:4px 0;">Checklist para escolher uma oportunidade</h3><p style="font-size:13.5px;color:#4B5563;margin:0;">Compare opções antes de decidir.</p></div></div>
+      <div class="bonus-card">🎁<div><div class="tag">Bônus 3</div><h3 style="font-size:15px;margin:4px 0;">Planner de renda extra</h3><p style="font-size:13.5px;color:#4B5563;margin:0;">Organize suas metas e seu progresso.</p></div></div>
+      <div class="bonus-card">🎁<div><div class="tag">Bônus 4</div><h3 style="font-size:15px;margin:4px 0;">Guia rápido para criar uma oferta</h3><p style="font-size:13.5px;color:#4B5563;margin:0;">Estruture o que você vai oferecer.</p></div></div>
+      <div class="bonus-card" style="grid-column:1/-1;">🎁<div><div class="tag">Bônus 5</div><h3 style="font-size:15px;margin:4px 0;">Checklist para encontrar clientes</h3><p style="font-size:13.5px;color:#4B5563;margin:0;">Por onde começar a procurar as primeiras oportunidades.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section class="section" style="background:var(--white);">
+  <div class="wrap">
+    <h2 class="stitle center">Quem já conheceu o projeto</h2>
+
+    <div class="grid cols-3" style="margin-top:32px;">
+      <div class="stat-card">
+        <div class="num">+5.000</div>
+        <div class="lbl">pessoas já adquiriram</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">+4.000</div>
+        <div class="lbl">materiais acessados</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">+3.000</div>
+        <div class="lbl">avaliações positivas</div>
+      </div>
+    </div>
+
+    <div class="grid cols-3" style="margin-top:20px;">
+      <div class="card">
+        <div style="color:#F59E0B;font-size:15px;margin-bottom:8px;">⭐⭐⭐⭐⭐</div>
+        <h3 style="font-size:15px;">Lucas Almeida</h3>
+        <p>Gostei porque o conteúdo é bem direto e me ajudou a enxergar possibilidades que eu ainda não tinha considerado.</p>
+      </div>
+      <div class="card">
+        <div style="color:#F59E0B;font-size:15px;margin-bottom:8px;">⭐⭐⭐⭐⭐</div>
+        <h3 style="font-size:15px;">Mariana Souza</h3>
+        <p>Material simples de entender e com várias ideias diferentes. O melhor foi poder escolher uma opção que combina comigo.</p>
+      </div>
+      <div class="card">
+        <div style="color:#F59E0B;font-size:15px;margin-bottom:8px;">⭐⭐⭐⭐⭐</div>
+        <h3 style="font-size:15px;">Gabriel Oliveira</h3>
+        <p>Achei interessante principalmente pela organização. Em vez de ficar procurando ideias em vários lugares, encontrei tudo reunido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="wrap" style="max-width:720px;">
+    <h2 class="stitle center">Talvez você esteja pensando…</h2>
+    <div style="margin-top:32px;">
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">E se eu não souber qual forma escolher? <span class="arrow">+</span></div>
+        <div class="faq-a"><p>O guia apresenta várias possibilidades organizadas por categoria, o que ajuda você a comparar e identificar qual combina mais com o seu perfil, tempo e realidade.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Preciso ter muito dinheiro para começar? <span class="arrow">+</span></div>
+        <div class="faq-a"><p>Não necessariamente. Algumas oportunidades exigem pouco ou nenhum investimento inicial, enquanto outras podem exigir ferramentas ou materiais específicos — isso varia de acordo com a opção escolhida.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Vou ganhar dinheiro imediatamente? <span class="arrow">+</span></div>
+        <div class="faq-a"><p>Não há garantia de resultados. O objetivo do material é apresentar oportunidades reais e orientar os primeiros passos — o resultado depende da sua dedicação, execução e do mercado.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Posso acessar pelo celular? <span class="arrow">+</span></div>
+        <div class="faq-a"><p>Sim. O material é 100% digital e pode ser acessado pelo celular, tablet ou computador.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Quanto tempo tenho acesso? <span class="arrow">+</span></div>
+        <div class="faq-a"><p>[Definir conforme a configuração da oferta — ex.: acesso vitalício ou por período determinado].</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA AGRESSIVA -->
+<section class="section" style="background:var(--white);">
+  <div class="wrap" style="max-width:800px;">
+    <h2 class="stitle center">Você pode continuar procurando sozinho…</h2>
+    <p class="slead center" style="margin-left:auto;margin-right:auto;">Ou pode ter 50 possibilidades organizadas em um único lugar e começar a descobrir qual delas faz sentido para você.</p>
+
+    <div class="versus-grid" style="margin-top:32px;">
+      <div class="versus-col bad">
+        <h3>SEM O GUIA</h3>
+        <ul>
+          <li>❌ Continuar procurando informações espalhadas</li>
+          <li>❌ Abrir dezenas de vídeos e páginas</li>
+          <li>❌ Ficar sem saber qual caminho escolher</li>
+        </ul>
+      </div>
+      <div class="versus-col good">
+        <h3>COM O GUIA</h3>
+        <ul>
+          <li>✅ 50 oportunidades organizadas</li>
+          <li>✅ Explicações práticas</li>
+          <li>✅ Passos iniciais claros</li>
+          <li>✅ Checklists</li>
+          <li>✅ Plano de ação</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="price-box" style="margin-top:36px;">
+      <div class="old">R$19,90</div>
+      <div class="new">R$7,90</div>
+      <div class="per">condição especial de hoje</div>
+      <a href="https://pay.kiwify.com.br/eCYjCUn" class="btn btn-primary btn-full" style="max-width:360px;margin:0 auto;">SIM, QUERO ACESSAR AGORA</a>
+    </div>
+  </div>
+</section>
+
+<!-- ESCASSEZ -->
+<section class="section">
+  <div class="wrap center" style="max-width:600px;">
+    <div class="eyebrow">Atenção</div>
+    <h2 class="stitle center">Esta condição especial pode não permanecer disponível.</h2>
+    <div class="clock" id="clock2" style="justify-content:center;margin:24px auto 0;">
+      <span id="hh2" style="background:var(--blue-10);color:var(--blue-dark);border-color:var(--blue-20);">00</span><span class="sep" style="color:var(--blue-dark);">h</span>
+      <span id="mm2" style="background:var(--blue-10);color:var(--blue-dark);border-color:var(--blue-20);">00</span><span class="sep" style="color:var(--blue-dark);">m</span>
+      <span id="ss2" style="background:var(--blue-10);color:var(--blue-dark);border-color:var(--blue-20);">00</span><span class="sep" style="color:var(--blue-dark);">s</span>
+    </div>
+    <p class="small muted" style="margin-top:18px;">O produto é digital e não possui estoque físico — a condição de preço é que é por tempo limitado.</p>
+  </div>
+</section>
+
+<!-- WHATSAPP -->
+<section class="section" style="background:var(--white);">
+  <div class="wrap" style="max-width:480px;">
+    <div class="wpp-box">
+      <h3 style="font-size:18px;">Ficou com alguma dúvida?</h3>
+      <p class="muted" style="margin:8px 0 20px;font-size:14.5px;">Fale conosco pelo WhatsApp.</p>
+      <a href="https://wa.me/5521984336288" class="btn btn-wpp">💬 FALAR NO WHATSAPP</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="section">
+  <div class="wrap">
+    <div class="final-cta">
+      <h2>Talvez você não precise de mais uma ideia.</h2>
+      <div class="sub">Talvez precise apenas encontrar uma que faça sentido para você.</div>
+      <p class="body">Você não precisa mudar sua vida hoje. Você precisa apenas começar a construir uma possibilidade diferente. As 50 ideias estão organizadas — agora falta descobrir qual delas combina com você.</p>
+
+      <div class="price-highlight">
+        <span class="price-old">R$19,90</span>
+        <span class="price-new">R$7,90</span>
+      </div>
+
+      <div style="margin-top:26px;" class="btn-row">
+        <a href="https://pay.kiwify.com.br/eCYjCUn" class="btn btn-primary">QUERO COMEÇAR AGORA</a>
+      </div>
+
+      <div class="mini">
+        <span>🔒 Pagamento seguro</span>
+        <span>💻 Acesso digital</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <h4>50 Formas de Ganhar Dinheiro</h4>
+      <p style="font-size:13px;color:#94A3B8;">Um guia digital com 50 oportunidades de renda extra explicadas de forma prática.</p>
+    </div>
+    <div class="links">
+      <a href="#">Termos de Uso</a>
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Contato</a>
+      <a href="https://wa.me/5521984336288">WhatsApp: (21) 98433-6288</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="disclaimer">
+      Este produto é educacional e não garante resultados financeiros. Os resultados dependem de diversos fatores individuais, incluindo dedicação, experiência, mercado e execução.
+    </div>
+    <div class="bottom">© 2026 50 Formas de Ganhar Dinheiro. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<script>
+  // Countdown that resets automatically every day at 00:00 (local time)
+  function updateCountdowns(){
+    const now = new Date();
+    const midnight = new Date(now);
+    midnight.setHours(24,0,0,0); // next 00:00
+    const diff = midnight - now;
+
+    const h = Math.floor(diff / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+
+    const pad = n => String(n).padStart(2,'0');
+
+    const set = (id, val) => { const el = document.getElementById(id); if(el) el.textContent = pad(val); };
+    set('hh', h); set('mm', m); set('ss', s);
+    set('hh2', h); set('mm2', m); set('ss2', s);
+  }
+  updateCountdowns();
+  setInterval(updateCountdowns, 1000);
+</script>
+
+</body>
+</html>
